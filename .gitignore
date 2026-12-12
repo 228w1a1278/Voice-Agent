@@ -1,0 +1,11 @@
+.env
+.env.*
+ai/
+venv/
+.venv/
+__pycache__/
+*.pyc
+credentials/
+*.db
+*.sqlite
+*.sqlite3
